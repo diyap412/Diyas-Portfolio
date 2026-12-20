@@ -1,8 +1,8 @@
-# Diya Patel · Computer Engineering
+# Diya’s Portfolio
 
 My portfolio covers embedded firmware, controls and digital logic at the University of Illinois Chicago.
 
-[Open the portfolio](https://diyap412.github.io/)
+[Open the portfolio](https://diyap412.github.io/Diyas-Portfolio/)
 
 Select a signal on the chip diagram or a project in the list to see build notes. The ESP32 monitor includes a browser simulation of the temperature alert with humidity held at 45%. It uses simulated values.
 
