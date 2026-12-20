@@ -1,6 +1,6 @@
 # Diya’s Portfolio
 
-My portfolio covers embedded firmware, controls and digital logic at the University of Illinois Chicago.
+I’m a computer engineering student at the University of Illinois Chicago with a concentration in **Controls, Robotics & Embedded Systems**. My projects cover embedded firmware, controls and digital logic.
 
 [Open the portfolio](https://diyap412.github.io/Diyas-Portfolio/)
 
